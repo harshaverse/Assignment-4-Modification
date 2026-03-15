@@ -93,7 +93,7 @@ Assignment-4-Modification
 | 🔩 Parameter        | 📋 Value                          |
 |--------------------|----------------------------------|
 | **Solver**         | RANS (Reynolds Averaged Navier-Stokes) |
-| **Turbulence Model** | SST $k$-w             |
+| **Turbulence Model** | SST $k$-omega                  |
 | **Flow Type**      | Compressible flow                |
 
 ### 📜 Governing Equations
